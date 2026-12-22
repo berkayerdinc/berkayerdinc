@@ -7,9 +7,9 @@ I'm a product designer in Istanbul, 15+ years in. I design the product, write th
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ninthskygames.com/en/poe2/overlay"><img src="img/overlay.webp" alt="9SKY Overlay: the Roadmap page over a Lich painting"></a>
-<h3><a href="https://ninthskygames.com/en/poe2/overlay">9SKY Overlay</a></h3>
-A free overlay for Path of Exile 2, on Windows. Press Ctrl + C on an item and it tells you to wear it or sell it, and why.
+<a href="https://github.com/berkayerdinc/9sky-overlay"><img src="img/overlay.webp" alt="9SKY Overlay: the Roadmap page over a Lich painting"></a>
+<h3><a href="https://github.com/berkayerdinc/9sky-overlay">9SKY Overlay</a></h3>
+A free, open source overlay for Path of Exile 2, on Windows. Press Ctrl + C on an item and it tells you to wear it or sell it, and why.
 </td>
 <td width="50%" valign="top">
 <a href="https://ninthskygames.com/en"><img src="img/9sky.webp" alt="9SKY website"></a>
